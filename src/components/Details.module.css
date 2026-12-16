@@ -7,7 +7,7 @@
 
 .photo {
   width: 100%;
-  height: auto;
+  aspect-ratio: 1;
   border: 2px solid var(--portal);
   border-radius: var(--radius);
 }
@@ -123,7 +123,8 @@
   line-height: 1.25;
 }
 
-.cast img {
+.avatar {
+  flex: none;
   width: 72px;
   height: 72px;
   border: 2px solid var(--border);
@@ -131,7 +132,7 @@
   transition: border-color 160ms ease;
 }
 
-.cast a:hover img {
+.cast a:hover .avatar {
   border-color: var(--portal);
 }
 

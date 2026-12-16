@@ -33,6 +33,11 @@
   background: var(--surface-2);
 }
 
+.photo {
+  position: absolute;
+  inset: 0;
+}
+
 .face img {
   width: 100%;
   height: 100%;

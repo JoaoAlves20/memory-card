@@ -25,12 +25,9 @@
   box-shadow: 0 10px 30px var(--portal-glow);
 }
 
-.button img {
+.photo {
   width: 100%;
-  height: auto;
   aspect-ratio: 1;
-  object-fit: cover;
-  background: var(--surface-2);
 }
 
 .body {

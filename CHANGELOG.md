@@ -25,11 +25,14 @@ Projeto reescrito em React + TypeScript + Vite.
   - `<dialog>` nativo;
   - respeito a "reduzir movimento".
 - Imagens da partida baixadas antes de ela começar.
+- Foto que não carrega:
+  - mostra um esqueleto animado enquanto é pedida de novo, até 3 vezes em 17 s;
+  - se não vier, mostra as iniciais do personagem, nunca o ícone de imagem quebrada.
 - Imagem de fundo comprimida de 3,5 MB para 313 KB.
 
 ### Qualidade
 
-- 53 testes automatizados (Vitest + Testing Library), com cobertura de 90% das linhas.
+- 61 testes automatizados (Vitest + Testing Library), com cobertura de 90% das linhas.
 - Lint com oxlint, formatação com Prettier e TypeScript em modo estrito.
 - CI no GitHub Actions em cada push e PR.
 

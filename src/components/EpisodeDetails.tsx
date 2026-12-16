@@ -5,6 +5,7 @@ import type { Episode } from '../api/types'
 import { useI18n } from '../i18n/useI18n'
 import { Modal } from './Modal'
 import styles from './Details.module.css'
+import { CharacterImage } from './CharacterImage'
 
 /** Um episódio e o elenco dele (cada personagem leva à página de personagens). */
 export function EpisodeDetails({ episode, onClose }: { episode: Episode; onClose: () => void }) {
@@ -33,7 +34,14 @@ export function EpisodeDetails({ episode, onClose }: { episode: Episode; onClose
             {cast.data.map((character) => (
               <li key={character.id}>
                 <Link to={`/characters?id=${character.id}`}>
-                  <img src={character.image} alt="" loading="lazy" width={72} height={72} />
+                  <CharacterImage
+                    className={styles.avatar}
+                    src={character.image}
+                    name={character.name}
+                    loading="lazy"
+                    width={72}
+                    height={72}
+                  />
                   <span>{character.name}</span>
                 </Link>
               </li>

@@ -36,6 +36,8 @@ dificuldade, catálogo de personagens e episódios, em português e inglês.
 - **Resistente a falhas da API:**
   - novas tentativas espaçadas, com aviso na tela, quando a API limita os pedidos;
   - cache das respostas;
+  - foto que não carrega não vira ícone quebrado: aparece um esqueleto animado, a foto é pedida de novo algumas
+    vezes e, se mesmo assim não vier, aparecem as iniciais do personagem;
   - partida com os personagens clássicos do projeto se a API estiver fora do ar.
 - **Acessível e responsivo:**
   - funciona pelo teclado;
@@ -131,13 +133,14 @@ Algumas escolhas que valem destacar:
 
 ## Testes
 
-São 53 testes, com cobertura de 90% das linhas:
+São 61 testes, com cobertura de 90% das linhas:
 
 - **Unitários:**
   - regras do jogo;
   - sorteio sem repetição;
   - recordes, incluindo dado corrompido no navegador;
   - formatação;
+  - foto com novas tentativas e iniciais quando não carrega;
   - cliente da API (com `fetch` simulado).
 - **De página, com a interface montada de verdade:**
   - validação do nome e troca de idioma;

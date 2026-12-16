@@ -41,6 +41,7 @@ const pt = {
     error:
       'Não consegui falar com a Rick and Morty API. Confira a internet ou espere alguns segundos.',
     retry: 'Tentar de novo',
+    imageUnavailable: 'Imagem indisponível no momento',
   },
   home: {
     title: 'Jogo da memória',
@@ -135,6 +136,7 @@ const en: Messages = {
     retrying: 'The API asked for a break. Trying again in a moment...',
     error: "Couldn't reach the Rick and Morty API. Check your connection or wait a few seconds.",
     retry: 'Try again',
+    imageUnavailable: 'Image unavailable right now',
   },
   home: {
     title: 'Memory game',

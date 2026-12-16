@@ -63,15 +63,14 @@
   text-decoration: none;
 }
 
-.characters img {
+.avatar {
   width: 96px;
   height: 96px;
-  object-fit: cover;
   border: 2px solid var(--border);
   border-radius: 50%;
   transition: border-color 160ms ease;
 }
 
-.characters a:hover img {
+.characters a:hover .avatar {
   border-color: var(--portal);
 }

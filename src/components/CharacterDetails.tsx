@@ -6,6 +6,7 @@ import { ApiState } from './ApiState'
 import { Modal } from './Modal'
 import { StatusBadge } from './StatusBadge'
 import styles from './Details.module.css'
+import { CharacterImage } from './CharacterImage'
 
 /** Ficha completa de um personagem, com a lista de episódios em que ele aparece. */
 export function CharacterDetails({ id, onClose }: { id: number; onClose: () => void }) {
@@ -34,7 +35,14 @@ export function CharacterDetails({ id, onClose }: { id: number; onClose: () => v
         <p className={styles.notFound}>{t.details.notFound}</p>
       ) : (
         <article className={styles.layout}>
-          <img className={styles.photo} src={data.image} alt={data.name} width={300} height={300} />
+          <CharacterImage
+            className={styles.photo}
+            src={data.image}
+            name={data.name}
+            alt={data.name}
+            width={300}
+            height={300}
+          />
           <div className={styles.info}>
             <h2 className={styles.title}>{data.name}</h2>
             <StatusBadge status={data.status} />

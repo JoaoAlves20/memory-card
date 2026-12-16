@@ -4,6 +4,7 @@ import type { GameCharacter, Level } from '../game/engine'
 import { useI18n } from '../i18n/useI18n'
 import { formatTime } from '../lib/format'
 import styles from './ResultPage.module.css'
+import { CharacterImage } from '../components/CharacterImage'
 
 export interface ResultState {
   player: string
@@ -53,7 +54,13 @@ export function ResultPage() {
           {result.characters.map((character) => {
             const content = (
               <>
-                <img src={character.image} alt="" width={96} height={96} />
+                <CharacterImage
+                  className={styles.avatar}
+                  src={character.image}
+                  name={character.name}
+                  width={96}
+                  height={96}
+                />
                 <span>{character.name}</span>
               </>
             )
