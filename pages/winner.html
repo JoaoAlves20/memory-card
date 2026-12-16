@@ -2,21 +2,31 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="stylesheet" href="../styles/globalStyle.css">
     <link rel="stylesheet" href="../styles/winner.css">
-    
+
     <title>Memory Game | Results</title>
 </head>
 <body>
-    
+
     <div class="winner">
         <div class="data">
             <h1 class="message"></h1>
             <h2 class="seconds"></h2>
         </div>
-        
-        <button class="index">Retornar</button>
+
+        <section class="found" hidden>
+            <h3>Personagens desta partida</h3>
+            <ul class="found_list"></ul>
+        </section>
+
+        <div class="actions">
+            <button class="again" type="button">Jogar de novo</button>
+            <a class="characters_link" href="characters.html">Ver personagens</a>
+            <button class="index" type="button">Retornar</button>
+        </div>
     </div>
 
     <script src="../src/winner.js"></script>

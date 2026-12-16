@@ -51,3 +51,13 @@
     color: #aaa;
     cursor: auto;
 }
+.login_link {
+    margin-top: 24px;
+    color: #39813a;
+    font-size: 0.7em;
+    text-decoration: none;
+}
+
+.login_link:hover {
+    text-decoration: underline;
+}
