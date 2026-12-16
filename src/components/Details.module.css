@@ -1,0 +1,161 @@
+.layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 24px;
+  padding: 28px;
+}
+
+.photo {
+  width: 100%;
+  height: auto;
+  border: 2px solid var(--portal);
+  border-radius: var(--radius);
+}
+
+.info {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.title {
+  padding-right: 40px;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.related {
+  grid-column: 1 / -1;
+}
+
+.related h3,
+.episode h3 {
+  margin: 8px 0 12px;
+  font-size: 1rem;
+}
+
+.count {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-height: 220px;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.chips a {
+  display: inline-block;
+  max-width: 260px;
+  padding: 6px 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 0.85rem;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chips a:hover {
+  border-color: var(--portal);
+}
+
+.chips strong {
+  color: var(--portal);
+}
+
+.episode {
+  display: grid;
+  gap: 8px;
+  padding: 28px;
+}
+
+.code {
+  color: var(--portal);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+}
+
+.cast {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.cast a {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  color: var(--text);
+  font-size: 0.8rem;
+  text-align: center;
+  text-decoration: none;
+  line-height: 1.25;
+}
+
+.cast img {
+  width: 72px;
+  height: 72px;
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  transition: border-color 160ms ease;
+}
+
+.cast a:hover img {
+  border-color: var(--portal);
+}
+
+.muted,
+.notFound {
+  color: var(--muted);
+}
+
+.notFound {
+  padding: 40px;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .layout {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .photo {
+    max-width: 220px;
+  }
+
+  .episode {
+    padding: 20px;
+  }
+}

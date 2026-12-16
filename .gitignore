@@ -1,0 +1,16 @@
+# Dependências e build
+node_modules
+dist
+coverage
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor e sistema
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db

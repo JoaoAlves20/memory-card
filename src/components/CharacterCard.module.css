@@ -1,0 +1,51 @@
+.card {
+  list-style: none;
+}
+
+.button {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  text-align: left;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  border-color: var(--portal);
+  box-shadow: 0 10px 30px var(--portal-glow);
+}
+
+.button img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: var(--surface-2);
+}
+
+.body {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+}

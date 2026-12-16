@@ -1,0 +1,230 @@
+/* Design tokens e estilos base. Os componentes usam CSS Modules (*.module.css) por cima disto. */
+
+:root {
+  --bg: #070b10;
+  --surface: #0f1621;
+  --surface-2: #152030;
+  --border: #1f2c3d;
+  --text: #e8f0f7;
+  --muted: #93a4b8;
+  --portal: #97ce4c;
+  --portal-strong: #b6f05a;
+  --portal-glow: rgb(151 206 76 / 35%);
+  --cyan: #29d3e6;
+  --danger: #ff6b6b;
+  --warning: #f6c344;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --shadow: 0 18px 50px rgb(0 0 0 / 45%);
+
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Press Start 2P', 'Courier New', monospace;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgb(41 211 230 / 12%), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgb(151 206 76 / 12%), transparent 60%), var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--portal);
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.display {
+  font-family: var(--font-display);
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.page {
+  width: min(1180px, 100% - 32px);
+  margin-inline: auto;
+  padding-block: 40px 72px;
+}
+
+.page-title {
+  font-size: clamp(1.25rem, 3vw, 1.8rem);
+  color: var(--portal);
+  text-shadow: 0 0 22px var(--portal-glow);
+}
+
+.page-subtitle {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.panel {
+  background: rgb(15 22 33 / 88%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(6px);
+}
+
+/* Botões */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--text);
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--portal);
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--portal);
+  border-color: var(--portal);
+  color: #0b1207;
+  box-shadow: 0 8px 24px var(--portal-glow);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--portal-strong);
+}
+
+.btn-ghost {
+  background: transparent;
+}
+
+/* Campos */
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.input,
+.select {
+  min-height: 44px;
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.input:focus,
+.select:focus {
+  border-color: var(--portal);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--portal-glow);
+}
+
+/* Selo de status */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgb(147 164 184 / 16%);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+
+.badge-alive::before {
+  background: #55cc44;
+  box-shadow: 0 0 8px #55cc44;
+}
+
+.badge-dead::before {
+  background: var(--danger);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}

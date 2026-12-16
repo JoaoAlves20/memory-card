@@ -1,0 +1,14 @@
+.stars {
+  display: inline-flex;
+  gap: 2px;
+  font-size: 1.1em;
+}
+
+.on {
+  color: var(--warning);
+  text-shadow: 0 0 10px rgb(246 195 68 / 50%);
+}
+
+.off {
+  color: var(--border);
+}

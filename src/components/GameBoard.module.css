@@ -1,0 +1,121 @@
+.game {
+  display: grid;
+  gap: 24px;
+  padding-top: 28px;
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 22px;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+}
+
+.stats dt {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.stats dd {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.player {
+  max-width: 160px;
+  overflow: hidden;
+  color: var(--portal);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  gap: clamp(8px, 1.4vw, 16px);
+  /* Cabe na altura da tela: cartas 3:4, descontando cabeçalho e placar. */
+  width: min(
+    100%,
+    calc(var(--columns) * 150px),
+    calc((100svh - 250px) / var(--rows) * 0.75 * var(--columns))
+  );
+  min-width: min(100%, 320px);
+  margin-inline: auto;
+}
+
+@media (max-width: 600px) {
+  .game {
+    gap: 14px;
+    padding-top: 14px;
+  }
+
+  .board {
+    width: 100%;
+    gap: 6px;
+  }
+
+  .board[data-columns='6'] {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .hud {
+    gap: 12px;
+    padding: 12px 14px;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: space-between;
+    gap: 4px 12px;
+    width: 100%;
+  }
+
+  /* No celular a dificuldade sai do placar para sobrar espaço (ela já está no endereço e no resultado). */
+  .stats > div:nth-child(2) {
+    display: none;
+  }
+
+  .stats dt {
+    font-size: 0.65rem;
+  }
+
+  .stats dd {
+    font-size: 1rem;
+  }
+
+  .player {
+    max-width: 90px;
+  }
+
+  .actions {
+    width: 100%;
+  }
+
+  .actions :global(.btn) {
+    min-height: 38px;
+    padding-block: 6px;
+  }
+
+  .actions :global(.btn) {
+    flex: 1;
+  }
+}
