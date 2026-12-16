@@ -1,0 +1,76 @@
+.result {
+  display: grid;
+  gap: 36px;
+}
+
+.card {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  width: min(620px, 100%);
+  margin-inline: auto;
+  padding: 36px 28px;
+  text-align: center;
+}
+
+.stars {
+  font-size: 2.6rem;
+}
+
+.level {
+  color: var(--muted);
+}
+
+.record {
+  padding: 8px 16px;
+  border: 1px solid var(--warning);
+  border-radius: 999px;
+  color: var(--warning);
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.subtitle {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.characters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.characters a,
+.characters div {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  transition: border-color 160ms ease;
+}
+
+.characters a:hover .avatar {
+  border-color: var(--portal);
+}

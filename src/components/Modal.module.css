@@ -1,0 +1,38 @@
+.dialog {
+  /* O reset global zera a margem; "auto" devolve a centralização nativa do <dialog>. */
+  margin: auto;
+  width: min(760px, 100% - 32px);
+  max-height: calc(100vh - 48px);
+  padding: 0;
+  border: 1px solid var(--portal);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow:
+    0 0 70px var(--portal-glow),
+    var(--shadow);
+  overflow: auto;
+}
+
+.dialog::backdrop {
+  background: rgb(2 6 12 / 78%);
+  backdrop-filter: blur(3px);
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(7 11 16 / 70%);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.close:hover {
+  color: var(--portal);
+}

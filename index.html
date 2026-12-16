@@ -1,27 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link rel="stylesheet" href="./styles/globalStyle.css">
-    <link rel="stylesheet" href="./styles/login.css">
-    
-    <title>Memory Game | Login</title>
-</head>
-<body>
-
-    <form class="login_form">
-        <div class="login_header">
-            <img src="./images/brain.png" alt="brain icon">
-            <h1>Memory Game</h1>
-        </div>
-
-        <input type="text" class="login_input" placeholder="Name">
-        <button class="login_button" type="submit" disabled>Play</button>
-        <a class="login_link" href="pages/characters.html">Ver personagens</a>
-    </form>
-    
-    <script src="./src/login.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070b10" />
+    <meta
+      name="description"
+      content="Jogo da memória com personagens aleatórios da Rick and Morty API, recordes por dificuldade e páginas de personagens e episódios."
+    />
+    <link rel="icon" type="image/png" href="/brain.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&display=swap"
+    />
+    <title>Memory Card · Rick and Morty</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
