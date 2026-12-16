@@ -2,10 +2,11 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="stylesheet" href="../styles/globalStyle.css">
     <link rel="stylesheet" href="../styles/game.css">
-    
+
     <title>Memory Game</title>
 </head>
 <body>
@@ -13,13 +14,23 @@
     <main>
         <header>
             <span class="player"></span>
-            <span>Tempo: <span class="timer">00</span></span>
+            <span>Pares: <span class="pairs">0/10</span></span>
+            <span>Tempo: <span class="timer">0</span></span>
+            <a class="header_link" href="characters.html">Personagens</a>
         </header>
-        
+
+        <div class="status" role="status">
+            <p class="status_text"></p>
+            <div class="status_actions">
+                <button class="status_retry" type="button" hidden>Tentar de novo</button>
+                <button class="status_classic" type="button" hidden>Jogar com os clássicos</button>
+            </div>
+        </div>
+
         <div class="grid"></div>
-    
-        <script src="../src/game.js"></script>
     </main>
 
+    <script src="../src/api.js"></script>
+    <script src="../src/game.js"></script>
 </body>
 </html>
